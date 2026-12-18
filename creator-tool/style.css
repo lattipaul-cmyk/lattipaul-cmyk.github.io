@@ -1,0 +1,4 @@
+body{background:#000;color:#f5f5f5;font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6}
+h1,h2{color:#E8B33C}a{color:#E8B33C}.card{border:1px solid #333;border-radius:14px;padding:20px;margin:18px 0}
+button,.btn{background:#E8B33C;color:#000;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button.secondary{background:#222;color:#f5f5f5}input{margin:12px 0}.muted{color:#aaa}

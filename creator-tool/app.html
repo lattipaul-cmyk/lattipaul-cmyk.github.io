@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TWT Creator Tool — Your TikTok drafts</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>TWT Creator Tool</h1>
+<div id="status" class="card">Checking your connection…</div>
+<div id="connect" class="card" hidden><h2>Connect your TikTok account</h2>
+<p>By continuing you agree to our <a href="../terms.html">Terms</a> and <a href="../privacy.html">Privacy Policy</a>.
+TikTok will ask you to approve two things only: seeing your basic profile, and uploading videos to your inbox/drafts.</p>
+<button id="login">Sign in with TikTok</button></div>
+<div id="tool" class="card" hidden><h2 id="who"></h2>
+<label>Choose a video you own (MP4/WebM/MOV, up to 64 MB in this version)<br>
+<input id="file" type="file" accept="video/mp4,video/webm,video/quicktime"></label>
+<p><label><input id="rights" type="checkbox"> I own this video or have the rights to upload it, and I want it sent to my TikTok drafts.</label></p>
+<button id="upload">Send to my TikTok drafts</button>
+<p id="result" role="status"></p>
+<hr><p><button id="disconnect" class="secondary">Disconnect and delete my data</button></p>
+<p class="muted">Disconnect revokes TWT Creator Tool access and deletes your stored tokens and profile record from our backend.
+Drafts already in your TikTok inbox stay in your TikTok account until you delete them there.</p></div>
+<script src="config.js"></script><script src="app.js"></script></body></html>
